@@ -1,0 +1,6 @@
+{
+  "name": "PRactive — Temukan mentor Kehumasan mu",
+  "description": "Platform mentoring kehumasan 1-on-1 untuk mahasiswa komunikasi, fresh graduate, dan praktisi junior bersama praktisi terafiliasi PERHUMAS, APPRI, dan PRSI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
